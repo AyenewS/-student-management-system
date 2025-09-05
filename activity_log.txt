@@ -1,0 +1,18 @@
+2025-09-01 12:35:14.390094 - AyenewS - Logged in
+2025-09-01 12:35:43.319335 - AyenewS - Added student 101
+2025-09-01 12:35:50.652848 - AyenewS - Logged out
+2025-09-01 12:47:10.266839 - AyenewS - Logged in
+2025-09-01 12:47:31.757838 - AyenewS - Added student 101
+2025-09-01 12:47:57.497578 - AyenewS - Added student 102
+2025-09-01 12:48:32.200368 - AyenewS - Added student 103
+2025-09-01 12:50:59.761113 - AyenewS - Logged in
+2025-09-04 12:36:43.272287 - AyenewS - Logged in
+2025-09-04 12:37:13.602273 - AyenewS - Added student 103
+2025-09-04 12:38:24.400981 - AyenewS - Updated student 103
+2025-09-04 12:39:26.526994 - AyenewS - Updated student 103
+2025-09-04 12:39:37.980383 - AyenewS - Deleted student 103
+2025-09-04 12:39:37.980383 - AyenewS - Deleted student 103
+2025-09-04 12:40:18.228183 - AyenewS - Logged out
+2025-09-05 18:23:04.174450 - AyenewS - Logged in
+2025-09-05 18:23:19.709267 - AyenewS - Added student 106
+2025-09-05 18:24:15.572511 - AyenewS - Logged out
