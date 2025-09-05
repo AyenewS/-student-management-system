@@ -1,43 +1,38 @@
-�
-� Student Management System 
+Student Management System 
 A simple Python-based Student Management System developed as a capstone project for the 
 RITA Africa Python Fundamentals Course. 
 This application allows secure login, student record management (CRUD), report generation, 
 and file-based data persistence. 
 
-�
-� Features 
+Features 
 • Authentication System – Secure login with user accounts stored in users.txt 
-• Student Data Management – Add, view, search, update, and delete student 
-records 
+• Student Data Management – Add, view, search, update, and delete student records 
 • Report Generation – Generate basic reports on total students and grad distribution 
 • Activity Logging – Tracks user logins, logouts, and actions in activity_log.txt 
-• File-Based Storage – Data is stored in text files (students.txt, users.txt) for 
-persistence 
- 
-�
-�️ Technologies Used 
+• File-Based Storage – Data is stored in text files (students.txt, users.txt) for persistence
+
+Technologies Used 
 • Python 3.x 
 • File Handling (TXT) 
 • Datetime module (for logging timestamps) 
 • Getpass module (for hidden password entry) 
-�
-� Project Structure 
+
+Project Structure 
 student_management_system/ 
 │── main.py              # Main program (menu-driven interface) 
 │── users.txt            # Stores usernames and passwords 
 │── students.txt         # Stores student records 
 │── activity_log.txt     # Stores user activity logs 
  
-    How to Run 
+How to Run 
 1. Clone this repository: 
 2. git clone https://github.com/yourusername/student-management-system.git 
 3. cd student-management-system 
 4. Run the program: 
 5. python main.py 
 6. If running for the first time, create an Admin account when prompted. 
- 
-       Usage 
+
+Usage 
 • Login with a valid username and password. 
 • Use the menu to: 
 o Add a new student 
@@ -47,7 +42,8 @@ o Update student details
 o Delete student records 
 o Generate a student report 
 • Logout : when done (session activity will be logged). 
-      Sample Report Output 
+      
+Sample Report Output 
       Student Report 
 Total Students: 4 
 Grade A: 2 student(s) 
